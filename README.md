@@ -9,5 +9,5 @@ what it can actually do: a semi-functional tensorflow model that trains with the
 
 uhh if you really wanted to make this then...don't. an esp32, ws2812b, sensors and a 3d printed base will do the job.
 
-WLED is suggested as an alternative, because they are rich with extensions and also can add sensor detection to it.
+WLED is suggested as an alternative, because that firmware is rich with extensions and you can also add sensor detection to it.
 check it out, it's pretty cool: https://kno.wled.ge/
